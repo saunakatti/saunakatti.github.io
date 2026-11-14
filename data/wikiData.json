@@ -83,7 +83,19 @@
             },
             "description": "A large, inhabited region of space in Galactic Region 9, mostly controlled by [[td-group|TD-Group]]. Parts of the region fall under control of [[noian_freedom_union|Noian Freedom Union]]. Connected to [[olias_union|Olia's Union]] via [[olia-noian_route|a major warp route]].",
             "onMap": true
+        },
+        "otar_nebula": {
+            "title": "Otar Nebula",
+            "aliases": "",
+            "type": "Nebula",
+            "attributes": {
+                "Location": "Capricorn's Great Nebula",
+                "Danger Level": "High"
+            },
+            "description": "A large inner nebula found in [[great_nebula|The Great Nebula]]. Best known for the great [[toopas|Toopa]] realm of [[tor_otar|Tor Otar]] and its surrounding regions.",
+            "onMap": true
         }
+
     },
 
     "systems": {
@@ -190,8 +202,21 @@
                 "Location": "No specific locations",
                 "Knowledge on Äen'e": "Extreme"
             },
-            "description": "A mysterious humanoid species from far after Capricorn's Galaxy existed.",
+            "description": "A mysterious humanoid species with high knowledge of [[aene|Äene]]. They'll tell you the best recipes and travel locations in the Galaxy but never who they are and where they come from.",
             "entryPath": "worldbuilding/wiki/beings/tellusians.md"
+        },
+        
+        "toopas": {
+            "title": "Toopas",
+            "aliases": "",
+            "type": "Species",
+            "attributes": {
+                "Originated": "The Val Conjunct",
+                "Location": "The Val Conjunct / Multiple Locations",
+                "Knowledge on Äen'e": "High"
+            },
+            "description": "One of the oldest highly intelligent species of [[capricorns_galaxy|Capricorn's Galaxy]], known for their great realms and inventions. The biggest civilization being [[atalval|Atal'Val]] in [[val_conjunct|The Val Conjunct]]."
+            
         }
     },
 
@@ -237,6 +262,15 @@
             "description": "A [[space_travel|Wormhole Machine]] that connects [[lumonea|Lumonea]] to [[lupovaleai|Lupovalea'i]]. This is the main point of entry to the main regions of [[capricorns_great_union|Capricorn's Great Union]] for members in regions near Lumonea, the most notable being [[olias_toopas|Olia's Toopas]] who are the protectors of this gate.",
             "entryPath": "worldbuilding/wiki/other/lumonea_gateway.md",
             "onMap": true
+        }
+    },
+
+    "knowledge": {
+        "space_travel": {
+            "title": "Space Travel",
+            "aliases": "",
+            "type": "Knowledge",
+            "description": "Everything about space travel, including falldrives, wormhole machines, interdimensional gateways and others."
         }
     },
 
