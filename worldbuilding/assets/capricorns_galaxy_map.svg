@@ -27,15 +27,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#4a4a4a"
      inkscape:document-units="px"
-     inkscape:zoom="5.28"
-     inkscape:cx="1589.1099"
-     inkscape:cy="750"
+     inkscape:zoom="29.86819"
+     inkscape:cx="1052.2064"
+     inkscape:cy="473.88207"
      inkscape:window-width="1896"
      inkscape:window-height="1024"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="sections"
+     inkscape:current-layer="objects"
      showgrid="false"
      showguides="true">
     <inkscape:grid
@@ -166,7 +166,7 @@
        id="swatch54"
        inkscape:swatch="solid"
        inkscape:label="purple"
-       gradientTransform="matrix(0,0,0,0,94.532631,22.482501)">
+       gradientTransform="matrix(0,0,0,0,227.73416,50.29523)">
       <stop
          style="stop-color:#ab57ff;stop-opacity:1;"
          offset="0"
@@ -176,7 +176,7 @@
        id="swatch53"
        inkscape:swatch="solid"
        inkscape:label="purplebg"
-       gradientTransform="matrix(3.4306404e-4,0,0,3.4306404e-4,-0.40915727,0.02278084)">
+       gradientTransform="matrix(9.0769026e-5,0,0,9.0769026e-5,-0.10825619,0.00602743)">
       <stop
          style="stop-color:#9137ff;stop-opacity:0.08938539;"
          offset="0"
@@ -674,6 +674,18 @@
        id="linearGradient29"
        gradientUnits="userSpaceOnUse"
        gradientTransform="matrix(0.00408479,0,0,0.00408479,300.88017,150.67404)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#swatch52"
+       id="linearGradient26"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.02317207,0,0,0.02317207,182.83958,76.307073)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#swatch52"
+       id="linearGradient32"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.00408479,0,0,0.00408479,214.97642,92.704612)" />
   </defs>
   <rect
      style="fill:#030007;fill-opacity:1;stroke:none;stroke-width:0.770001;stroke-opacity:1;paint-order:markers fill stroke"
@@ -721,27 +733,27 @@
          inkscape:label="galaxyInfo"><tspan
            x="39.615234"
            y="49.950022"
-           id="tspan5"><tspan
+           id="tspan78"><tspan
              style="font-size:29.0423px;line-height:1.1;stroke:url(#swatch54);paint-order:stroke fill markers"
-             id="tspan1">Capricorn's Galaxy</tspan><tspan
+             id="tspan58">Capricorn's Galaxy</tspan><tspan
              style="stroke:url(#swatch54);paint-order:stroke fill markers"
-             id="tspan2"> </tspan><tspan
+             id="tspan59"> </tspan><tspan
              style="line-height:1.1"
-             id="tspan3">  SA(s)c</tspan><tspan
+             id="tspan60">  SA(s)c</tspan><tspan
              style="line-height:1.1"
-             id="tspan4">
+             id="tspan61">
 </tspan></tspan><tspan
            x="39.615234"
            y="78.656761"
-           id="tspan8"><tspan
+           id="tspan80"><tspan
              style="line-height:1.1"
-             id="tspan6">Lynx Cluster
+             id="tspan79">Lynx Cluster
 </tspan></tspan><tspan
            x="39.615234"
            y="106.0395"
-           id="tspan10"><tspan
+           id="tspan82"><tspan
              style="line-height:1.1"
-             id="tspan9">(Lynx Foundry // 20.16.25.53.8.4)</tspan></tspan></text>
+             id="tspan81">(Lynx Foundry // 20.16.25.53.8.4)</tspan></tspan></text>
     </g>
     <g
        id="credit"
@@ -755,9 +767,9 @@
          inkscape:label="credit"><tspan
            x="1737.9707"
            y="983.19975"
-           id="tspan12"><tspan
+           id="tspan85"><tspan
              style="stroke:none"
-             id="tspan11">Onni V</tspan></tspan></text>
+             id="tspan84">Onni V</tspan></tspan></text>
     </g>
   </g>
   <g
@@ -1172,7 +1184,8 @@
      inkscape:highlight-color="#de0e0c">
     <g
        id="great_nebula"
-       inkscape:label="great_nebula">
+       inkscape:label="great_nebula"
+       transform="translate(-0.00885836)">
       <path
          style="fill:url(#linearGradient53);stroke:url(#linearGradient54);stroke-width:0.142;stroke-dasharray:none;paint-order:markers fill stroke"
          d="m 246.88634,121.60405 17.7847,-4.72247 12.78948,0.71052 9.31936,7.06216 12.47728,3.32298 4.13758,9.86486 -3.27247,11.37212 -13.06965,3.19367 -14.92105,-2.48684 -11.71998,-7.89153 -14.63784,-0.17177 -6.17923,-10.7047 z"
@@ -1185,7 +1198,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.33333px;line-height:1.1;font-family:'NMS Futura Pro Book';-inkscape-font-specification:'NMS Futura Pro Book, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect47);shape-padding:0.0839204;display:inline;fill:#9137ff;fill-opacity:1;stroke:none;stroke-width:0.536693;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"><tspan
            x="931.34961"
            y="525.1432"
-           id="tspan13">The Great Nebula </tspan></text>
+           id="tspan86">The Great Nebula </tspan></text>
     </g>
     <g
        id="olias_union"
@@ -1297,6 +1310,26 @@
      id="subSections"
      inkscape:label="subSections"
      inkscape:highlight-color="#ff8809">
+    <g
+       id="otar_nebula"
+       inkscape:label="otar_nebula">
+      <path
+         style="fill:url(#swatch53);stroke:url(#swatch54);stroke-width:0.0627062;paint-order:stroke fill markers"
+         d="m 277.76238,119.91438 3.95873,2.30508 2.30507,3.10685 -1.85406,2.50552 -4.6603,-0.75165 -2.05451,-3.00663 -3.40752,-0.85188 -0.60132,-2.75608 z"
+         id="path4" />
+      <text
+         xml:space="preserve"
+         style="font-size:0.718464px;line-height:1.1;font-family:'NMS Futura Pro Book';-inkscape-font-specification:'NMS Futura Pro Book, Normal';writing-mode:lr-tb;direction:ltr;fill:url(#swatch54);stroke:none;stroke-width:0.0154796;paint-order:stroke fill markers"
+         x="294.73444"
+         y="81.15126"
+         id="text24"
+         transform="rotate(9.1392277)"><tspan
+           sodipodi:role="line"
+           id="tspan24"
+           style="fill:url(#swatch54);stroke:none;stroke-width:0.0154796"
+           x="294.73444"
+           y="81.15126">Otar Nebula</tspan></text>
+    </g>
     <g
        id="val_conjunct"
        inkscape:label="val_conjunct">
@@ -1529,18 +1562,18 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:1.1;font-family:'NMS Futura Pro Book';-inkscape-font-specification:'NMS Futura Pro Book, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;baseline-shift:baseline;white-space:pre;shape-inside:url(#rect44);shape-padding:6.13765;display:inline;fill:#6519c2;fill-opacity:1;stroke:none;stroke-width:0.536693;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"><tspan
            x="979.79883"
            y="470.29438"
-           id="tspan15"><tspan
+           id="tspan92"><tspan
              style="baseline-shift:baseline"
-             id="tspan14">The Capricorn </tspan></tspan><tspan
+             id="tspan91">The Capricorn </tspan></tspan><tspan
            x="979.79883"
            y="483.49439"
-           id="tspan23"><tspan
+           id="tspan97"><tspan
              style="baseline-shift:baseline"
-             id="tspan20">Emmiter (E</tspan><tspan
+             id="tspan93">Emmiter (E</tspan><tspan
              style="font-size:65%;baseline-shift:sub"
-             id="tspan21">0</tspan><tspan
+             id="tspan94">0</tspan><tspan
              style="baseline-shift:baseline"
-             id="tspan22">)</tspan></tspan></text>
+             id="tspan96">)</tspan></tspan></text>
     </g>
     <g
        id="ethu"
@@ -2166,6 +2199,27 @@
          style="stroke-width:0.05"
          x="387.67111"
          y="155.21342" /></text>
+    <g
+       id="tor_otar"
+       inkscape:label="tor_otar">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:0.233401px;line-height:1.1;font-family:'NMS Futura Pro Book';-inkscape-font-specification:'NMS Futura Pro Book, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:url(#linearGradient32);fill-opacity:1;stroke:none;stroke-width:0.0110268;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+         x="279.39999"
+         y="125.0536"
+         id="text101-0"><tspan
+           sodipodi:role="line"
+           id="tspan101-9"
+           style="fill:url(#linearGradient32);stroke-width:0.0110269"
+           x="279.39999"
+           y="125.0536">Tor Otar</tspan></text>
+      <circle
+         style="fill:url(#linearGradient26);stroke:none;stroke-width:0.0165504;stroke-dasharray:none;stroke-opacity:1;paint-order:markers fill stroke"
+         id="circle101-3"
+         cx="279.80728"
+         cy="125.20701"
+         r="0.065798551" />
+    </g>
   </g>
   <metadata
      id="metadata1">
