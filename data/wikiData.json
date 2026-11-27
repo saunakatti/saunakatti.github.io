@@ -205,7 +205,6 @@
             "description": "A mysterious humanoid species with high knowledge of [[aene|Äene]]. They'll tell you the best recipes and travel locations in the Galaxy but never who they are and where they come from.",
             "entryPath": "worldbuilding/wiki/beings/tellusians.md"
         },
-        
         "toopas": {
             "title": "Toopas",
             "aliases": "",
@@ -216,8 +215,18 @@
                 "Knowledge on Äen'e": "High"
             },
             "description": "One of the oldest highly intelligent species of [[capricorns_galaxy|Capricorn's Galaxy]], known for their great realms and inventions. The biggest civilization being [[atalval|Atal'Val]] in [[val_conjunct|The Val Conjunct]]."
-            
+        },
+        "wizards": {
+            "title": "Wizards",
+            "aliases": "",
+            "type": "Specialty",
+            "attributes": {
+                "Location": "No specific locations",
+                "Knowledge on Äen'e": "Extreme"
+            },
+            "description": "Individuals with exceptional knowledge on [[aene|Äen'e]], usually gained by centuries of stydy. Most are fairly unknown and prefer to keep it that way."
         }
+
     },
 
     "universe": {
