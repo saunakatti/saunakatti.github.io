@@ -793,7 +793,7 @@ Links page
 }
 
 /* ====================
-Worldbuilding wiki page
+Worldbuilding map page
 ==================== */
 .worldbuilding-page-wrapper {
     display: flex;
@@ -948,6 +948,82 @@ Worldbuilding wiki page
 }
 
 /* ====================
+Worldbuilding home page
+==================== */
+
+.worldbuilding-home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 1em;
+    margin-top: 1.5em;
+}
+
+.wb-home-section {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-mantle);
+    border: solid 2px var(--color-surface0);
+    padding: 1.5em;
+    width: auto;
+    flex-wrap: wrap;
+}
+
+.wb-home-section h1,
+.wb-home-section h2,
+.wb-home-section h3,
+.wb-home-section h4 {
+    margin-bottom: 0.5em;
+}
+
+.wb-home-section p {
+    margin-bottom: 0.8em;
+}
+
+.highlight {
+    background: var(--color-base);
+    padding: 1em;
+    border: 2px solid var(--color-surface0);
+    margin-top: 1em;
+}
+
+.highlight p {
+    font-size: 0.9rem;
+    margin-top: 0.3em;
+    margin-bottom: 0;
+}
+
+/* Sections */
+.wb-home-intro {
+    grid-column: 1 / span 2;
+    grid-row: 1;
+    border-color: var(--color-mauve);
+}
+
+.wb-home-updates {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    border-color: var(--color-lavender);
+}
+
+.wb-home-highlights {
+    grid-column: 1;
+    grid-row: 2;
+    border-color: var(--color-mauve);
+}
+
+.wb-home-directory {
+    grid-column: 2;
+    grid-row: 2;
+    border-color: var(--color-lavender);
+}
+
+.wb-home-directory .directoryList {
+    overflow-y: scroll;
+    max-height: 25em;
+}
+
+/* ====================
 RSS feed stuff
 ==================== */
 
@@ -1016,7 +1092,7 @@ Md entry rendering page
     margin-bottom: 5em;
     padding: 3em;
     background-color: var(--color-base);
-    border: solid 2px var(--color-surface0);
+   /* border: solid 2px var(--color-surface0); */
 }
 
 #entryBody h1 {font-size: 2.3rem; margin-bottom: 0.6em;}
@@ -1080,6 +1156,13 @@ Md entry rendering page
 .entryNav {
     display: flex;
     flex-wrap: wrap;
+    margin-top: 0;
+    margin-bottom: 1em;
+    gap: 0.7em;
+}
+
+.entryNav button, .entryNav .button {
+    margin: 0em;
 }
 
 #entryHeader {
@@ -1562,7 +1645,7 @@ Bare-bones page
 Accessibility
 ========== */
 @media(max-width: 1600px) {
-    
+
     .link-section-icon, .link-section-icon-newgrounds {
         display: none;
     }
@@ -1597,12 +1680,8 @@ Accessibility
         display: none;
     }
 
-    .home-grid {
-        display: flex;
-        flex-direction: column;
-    }
-
-    .link-page-grid {
+    .home-grid, .link-page-grid,
+    .worldbuilding-home-grid {
         display: flex;
         flex-direction: column;
     }
@@ -1622,14 +1701,12 @@ Accessibility
     #entryBody {
         padding: 2em;
     }
-    
 
     /* Wb page */
     .worldbuilding-layout {
         display: flex;
         flex-direction: column;
     }
-
 
     .map-column {
         height: 100%;
@@ -1675,6 +1752,30 @@ Accessibility
         flex-direction: column-reverse;
         gap: 0.2em;
     }
+}
+
+@media(max-width: 450px) {
+    #entryBody {
+        padding: 1em;
+    }
+
+    #entryBody h1 {font-size: 2.1rem; margin-bottom: 0.6em;}
+    #entryBody h2 {font-size: 1.7rem; margin-bottom: 0.4em; margin-top: 1.2em;}
+    #entryBody h3 {font-size: 1.3rem; margin-bottom: 0.4em; margin-top: 1.2em;}
+    #entryBody h4 {font-size: 1rem; margin-bottom: 0.3em;}
+
+    #entryBody p {
+        margin-bottom: 0.8em;
+        font-size: 0.95rem;
+        line-height: 1.5rem;
+    }
+
+    #entryBody li {
+        margin-bottom: 1em;
+        font-size: 0.95rem;
+        margin-left: 1em;
+    }
+
 }
 
 /* =======================

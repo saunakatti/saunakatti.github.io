@@ -4,111 +4,146 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>saunakatti ✦ worldbuilding</title>
+    <title>saunakatti ✦ home</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="assets/images/bee-icon-256.png">
     <!-- Load NF icons -->
     <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
-    <!-- Leaflet -->
-        <!-- Stylesheet-->
-        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-        crossorigin=""/>
-        <!-- JavaScript -->
-        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-        crossorigin=""></script>
 </head>
 <body>
-<!-- Map -->
-    <div class="map-column">
-        <div id="map"></div>
-    </div>
+<div class="page-wrapper">
 
-    <div class="worldbuilding-layout">
-
-        <div class="wb-top-buttons">
-            <button class="tabBtn active" onclick="switchTab('mapTab'), toggleWbSidebar(true)">Selection</button>
-            <button class="tabBtn" onclick="switchTab('directoryTab'), toggleWbSidebar(true)">Directory</button>
-            <button class="tabBtn" onclick="switchTab('updatesTab'), toggleWbSidebar(true)">Updates</button>
-            <button class="tabBtn" onclick="switchTab('guideTab'), toggleWbSidebar(true)">Guide</button>
-            <a href="index.html" class="button"><span class="nf-fa-home"></span> &nbsp; Home</a>
-        </div>
-
-        <aside id="wbSidebar" class="sidebar closed">
-            <button class="closeBtn" onclick="toggleWbSidebar()"><span class="nf-fa-close"></span></button>
-
-            <!-- tab 1: description panel (map and dir selections) -->
-            <div id="mapTab" class="tabContent active">
-                <div id="wikiText">
-                    <h2><span class="nf-md-book_multiple"></span> &nbsp; Capricorn's Encyclopedia</h2>
-                    <hr>
-                    <p>Select an object or region on the map or select one from the directory. See "Guide" for more information.</p>
-                    <p>You should also start by reading <a href="entry.html?file=worldbuilding/wiki/unrelated/welcome.md">Welcome.</a></p>
-                    <p>Best viewed with "Catppuccin Mocha" theme.</p>
-                </div>
-            </div>
-
-            <!-- tab 2: categorized directory (all entries) -->
-            <div id="directoryTab" class="tabContent" style="display: none;">
-                <input 
-                type="text"
-                id="directorySearch"
-                placeholder="Search titles, tags, attributes or descriptions..."
-                onkeyup="filterDirectory('directorySearch', 'directoryList')"
-                />
-                <div id="directoryList" class="directoryList"></div>
-            </div>
-
-            <!-- tab 3: updates -->
-            <div id="updatesTab" class="tabContent" style="display: none;">
-                <div class="updates-header">
-                    <h2 style="margin-bottom: 0.5em;">
-                        Encyclopedia Updates &nbsp; <a href="/rss/wiki-feed.xml" target="_blank" class="rss-link"><span class="nf-fa-square_rss"></span></a>
-                    </h2>
-                </div>
-                
-                <div id="wikiRssContainer">
-                    <p>Loading updates...</p>
-                </div>
-            </div>
-
-            <!-- tab 4: usage guide -->
-            <div id="guideTab" class="tabContent" style="display: none;">
+    <header class="site-header" id="siteHeader">
+        <div class="header-main">
+            <div class="header-title">
+                <img src="assets/images/saunakatti.jpg" alt="profile picture" height="43px";>
                 <div>
-                <h2>Encyclopedia Usage Guide</h2>
-                <hr>
-                <ul>
-                    <li><strong>Map Navigation:</strong> Click on any region or object on the map to open a short summary.</li>
-                    <li><strong>Directory:</strong> Use the "Directory" tab to browse and search all entries, also ones not on the map like Factions, Events and Beings.</li>
-                    <li><strong>Full Entries:</strong> Click "Read <span class="nf-fa-arrow_right"></span>" to read in-depth entries linked to eachother.</li>
-                    <li>
-                        <strong>Locate:</strong> Click "View on map <span class="nf-fa-location_crosshairs"></span>" to locate entries on the map.
-                        (Hidden entries have to be turned on from the settings for them to locate correctly.)
-                    </li>
-                    <li><strong>Updates:</strong> See "Updates" to learn about changes and additions. You can also follow the update feed.</li>
-                    <li><strong>Settings:</strong> Change the visiblity of some elements on the map.</li>
-                </ul>
+                    <h3 class="site-title"><a href="/">Saunakatti</a> 🌱</h3>
+                    <p class="site-tagline">For random stuff</p>
                 </div>
             </div>
+            <div class="header-links">
+                <h4><a href="links.html">Links</a></h4>
+                <h4><a href="blog.html">Blog</a></h4>
+                <h4><a href="guestbook.html">Guestbook</a></h4>
+                <h4><a href="docs.html">Digital Garden</a></h4>
+                <h4><a href="worldbuilding.html" class="active-page">Worldbuilding</a></h4>
+            </div>
 
-        </aside>
-
-        <!-- Wiki panel -->
-        <div class="wiki-column">
-
+            <button id="headerToggle" class="toggleBtn" aria-expanded="false" onclick="toggleHeader()">
+                <span class="nf-md-menu"></span>
+            </button>
         </div>
-        <!-- Settings -->
-        <div class="map-settings">
-            <h3><span class="nf-fa-cog"></span>&nbsp; Settings</h3>
-            <div class="map-settings-row">
-                <button class="map-setting" onclick="mapActivate('#galacticRegions')">Galactic Regions</button>
-                <button class="map-setting" onclick="mapActivate('#paths')">Interregional Paths</button>
+
+        <div class="header-expanded">
+            <div class="header-expanded-content">
+                <div class="expanded-layout">
+                    <div class="link-columns">
+                        <div class="link-group">
+                            <h3>Main Pages</h3>
+                            <ul>
+                                <li><a href="index.html"">Home</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                                <li><a href="worldbuilding.html" class="active-page">Worldbuilding</a></li>
+                                <li><a href="links.html">Links</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="link-group">
+                            <h3>Misc</h3>
+                            <ul>
+                                <li><a href="guestbook.html">Guestbook</a></li>
+                                <li><a href="docs.html">Digital Garden</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="link-group">
+                            <h3>Quick Links</h3>
+                            <ul>
+                                <li><a href="https://github.com/saunakatti/saunakatti.github.io/issues" class="link-external" target="_blank" rel="noopener noreferrer">Report Bugs and Give Suggestions</a></li>
+                                <li><a href="./rss/site-feed.xml">Follow Updates</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="header-settings">
+                        <div class="setting-item">
+                            <label for="themeSelect">Theme:</label>
+                            <select id="themeSelect" aria-label="Select Color Theme">
+                                <option value="catppuccin-mocha">Catppuccin Mocha</option>
+                                <option value="catppuccin-frappe">Catppuccin Frappé</option>
+                                <option value="catppuccin-latte">Catppuccin Latte</option>
+                                <option value="saunakatti">Saunakatti</option>
+                                <option value="legacy-light">Legacy Light</option>
+                            </select>
+                        </div>
+
+                        <div class="setting-item">
+                            <label for="fontSelect">Font:</label>
+                            <select id="fontSelect">
+                                <option value="notosans">Noto Sans</option>
+                                <option value="jetbrainsmono">JetBrainsMono</option>
+                                <option value="opendyslexic">OpenDyslexic</option>
+                            </select>
+                        </div>
+                    </div>
+
+                </div>
             </div>
         </div>
+    </header>
+
+    <div class="worldbuilding-home-grid">
+
+        <div class="wb-home-section wb-home-intro">
+            <h1>Welcome</h1>
+            <p>
+                Hi! This is a passion project of mine and not meant to be anything to take seriously. 
+                It's around 10 years old and has changed a lot since the first drawings.
+            </p>
+            <p><a href="https://en.wikipedia.org/wiki/Worldbuilding" rel="noreferrer noopener" target="_blank" class="link-external">
+                Worldbuilding on Wikipedia
+            </a></p>
+            <h2>Start Here</h2>
+            <h4><a href="entry.html?file=worldbuilding/wiki/unrelated/welcome.md">Welcome</a></h4>
+            <h4><a href="entry.html?file=worldbuilding/wiki/unrelated/authors.md">Credits</a></h4>
+            <h4><a href="worldbuilding-map.html">Explore the Map</a></h4>
+        </div>
+
+        <div class="wb-home-section wb-home-highlights">
+            <h2>Author's Picks</h2>
+            <div class="highlight">
+                <a href="entry.html?file=worldbuilding/wiki/universe/dimensions.md">Dimensions</a>
+                <p>About dimensions in the project.</p>
+            </div>
+            <div class="highlight">
+                <a href="entry.html?file=worldbuilding/wiki/knowledge/space_travel.md">Space Travel</a>
+                <p>Space is mindbogglingly vast and empty. How can one travel there.</p>
+            </div>
+        </div>
+
+        <div class="wb-home-section wb-home-directory">
+            <h2 id="sidebarDirectoryTitle">Directory</h2>
+            <input type="text" placeholder="Search entries by name..." id="directorySearch" onkeyup="filterDirectory('directorySearch', 'directoryList')">
+            <div id="directoryList" class="directoryList"></div>
+        </div>
+
+        <div class="wb-home-section wb-home-updates">
+            <h2>
+                Encyclopedia Updates &nbsp; <a href="/rss/wiki-feed.xml" target="_blank" class="rss-link"><span class="nf-fa-square_rss"></span></a>
+            </h2>
+            <div id="wikiRssContainer"></div>
+        </div>
     </div>
+
+</div>
+<footer>
+    <t>&copy; 2026 Saunakatti (Onni) &nbsp; </t>
+    <a href="https://github.com/saunakatti" target="_blank" rel="noopener noreferrer"> &nbsp;GitHub</a>
+    <p>made with <span class="nf-fa-heart" style="color: var(--color-red);"></span>
+</footer>
 <script src="scripts/main.js"></script>
-<script src="scripts/map.js"></script>
 <script src="scripts/rss.js" defer></script>
+<script src="scripts/worldbuilding.js"></script>
 </body>
 </html>

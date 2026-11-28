@@ -65,11 +65,15 @@ mapped. Trade-routes usually form on such paths.
 _The Deformer (Level 2)_
 
 The Deformer does exactly what its name suggests. It forms an impenetrable wall between
-the 3rd and 5th dimensions.
+the 3rd and 5th dimensions. This makes entering the 5th dimension by gaining momentum
+impossible.
 
 ### Dimension 5
 
 _The Äen'e Dimension (Level 3)_
+
+The 5th dimension reduces the distance needed to travel from point A to point B
+far shorter than using the edge between dimensions 3 and 4.
 
 ### Dimension 6
 

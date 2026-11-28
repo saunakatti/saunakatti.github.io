@@ -116,16 +116,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Dynamic Back-Link update
     const backLink = document.getElementById('backLink');
+    const mapLink = document.getElementById('mapLink');
     if (backLink) {
         if (isBlog) {
             backLink.href = 'blog.html';
             backLink.innerHTML = '<span class="nf-fa-arrow_left"></span>&nbsp; Back to Blog';
+            mapLink.style.display = 'none';
         } else if (isWiki) {
             backLink.href = 'worldbuilding.html';
-            backLink.innerHTML = '<span class="nf-fa-arrow_left"></span>&nbsp; Back to Worldbuilding';
+            backLink.innerHTML = '<span class="nf-fa-arrow_left"></span>&nbsp; Worldbuilding Home';
+            mapLink.style.display = 'block';
         } else if (isDocs) {
             backLink.href = 'docs.html';
             backLink.innerHTML = '<span class="nf-fa-arrow_left"></span>&nbsp; Back to Digital Garden';
+            mapLink.style.display = 'none';
         }
     }
 
