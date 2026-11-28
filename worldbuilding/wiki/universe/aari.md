@@ -5,8 +5,10 @@ as the stuff behind basically everything that exists. It is theorised to have a
 physical form somewhere not accessible to anything else than Ääri itself. It
 can also be argued that since Ääri probably makes up the dimensions, this "somewhere"
 has to be something outside the dimensions. The physical manifestation of Ääri in
-the dimensions is the existense of [Äen'e](./aene.md),
+the dimensions is the existence of [Äen'e](./aene.md),
 which are deeply connected to Ääri. Ääri has no beginning nor end.
+
+The Ääri can also be pretty much just seen as the Universe.
 
 ## Knowledge on Ääri
 

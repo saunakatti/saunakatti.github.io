@@ -94,6 +94,18 @@
             },
             "description": "A large inner nebula found in [[great_nebula|The Great Nebula]]. Best known for the great [[toopas|Toopa]] realm of [[tor_otar|Tor Otar]] and its surrounding regions.",
             "onMap": true
+        },
+        "atalval": {
+            "title": "Atal'val",
+            "aliases": "The Eternal Realm",
+            "type": "Region",
+            "attributes": {
+                "Location": "The Val Conjunct",
+                "Control": "Capricorn's Great Union / Independent",
+                "Capital": "Tophu"
+            },
+            "description": "An ancient [[toopa|Toopa]] realm. The most collective region found in the galaxy with great inner travel routes and bustling inner regions. The realm's capital is [[tophu|Tophu]] and it's found in [[val_conjunct|The Val Conjunct]].",
+            "entryPath": "worldbuilding/wiki/regions/atalval.md"
         }
 
     },
@@ -117,7 +129,6 @@
             "aliases": "",
             "type": "System",
             "attributes": {
-                "Danger Level": "High",
                 "Location": "Atal'val",
                 "Control": "Capricorn's Great Union"
             },
@@ -214,17 +225,31 @@
                 "Location": "The Val Conjunct / Multiple Locations",
                 "Knowledge on Äen'e": "High"
             },
-            "description": "One of the oldest highly intelligent species of [[capricorns_galaxy|Capricorn's Galaxy]], known for their great realms and inventions. The biggest civilization being [[atalval|Atal'Val]] in [[val_conjunct|The Val Conjunct]]."
+            "description": "One of the oldest highly intelligent species of [[capricorns_galaxy|Capricorn's Galaxy]], known for their great realms and inventions. The biggest civilization being [[atalval|Atal'Val]] in [[val_conjunct|The Val Conjunct]].",
+            "entryPath": "worldbuilding/wiki/beings/toopas.md"
         },
         "wizards": {
             "title": "Wizards",
-            "aliases": "",
+            "aliases": "Lumoe'i",
             "type": "Specialty",
             "attributes": {
                 "Location": "No specific locations",
                 "Knowledge on Äen'e": "Extreme"
             },
-            "description": "Individuals with exceptional knowledge on [[aene|Äen'e]], usually gained by centuries of stydy. Most are fairly unknown and prefer to keep it that way."
+            "description": "Individuals with exceptional knowledge on [[aene|Äen'e]], usually gained by centuries of stydy. Most are fairly unknown and prefer to keep it that way.",
+            "entryPath": "worldbuilding/wiki/beings/wizards.md"
+        },
+        "aaries": {
+            "title": "Ääries",
+            "aliases": "Äärie'i",
+            "type": "Unknown",
+            "attributes": {
+                "Originated": "Unknown",
+                "Location": "Unknown",
+                "Knowledge on Äen'e": "Otherworldly"
+            },
+            "description": "Beings with the highest known level of understanding on [[aene|Äen'e]]. Barely anything is known about the Ääries. Two are known to inhabit the [[capricorns_galaxy|galaxy]].",
+            "entryPath": "worldbuilding/wiki/beings/aaries.md"
         }
 
     },
@@ -234,25 +259,29 @@
             "title": "Ääri",
             "aliases": ["The Endless", "Everything"],
             "type": "Theory",
-            "attributes": {},
             "description": "Another part of a great mystery behind the Universe.",
             "entryPath": "worldbuilding/wiki/universe/aari.md"
         },
-
         "aene": {
             "title": "Äen'e",
             "aliases": ["Forces", "Magic"],
             "type": "Knowledge",
-            "attributes": {},
             "description": "The physical manifestation of Ääri.",
             "entryPath": "worldbuilding/wiki/universe/aene.md"
+        },
+        "dimensions": {
+            "title": "Dimensions",
+            "aliases": "Ulo'e",
+            "type": "Knowledge",
+            "description": "All about dimensions found in the Universe.",
+            "entryPath": "worldbuilding/wiki/universe/dimensions.md"
         }
     },
 
     "other": {
         "pol_atal": {
             "title": "Pol Atal",
-            "aliases": ["The Emitter Path", "The Hidden Path"],
+            "aliases": ["The Emitter Path", "The Hidden Path", "Vael Atal"],
             "type": "Interregional Path",
             "attributes": {
                 "Path Type": "Interdimensional Gate"
@@ -279,7 +308,8 @@
             "title": "Space Travel",
             "aliases": "",
             "type": "Knowledge",
-            "description": "Everything about space travel, including falldrives, wormhole machines, interdimensional gateways and others."
+            "description": "Everything about space travel, including falldrives, wormhole machines, interdimensional gateways and others.",
+            "entryPath": "worldbuilding/wiki/knowledge/space_travel.md"
         }
     },
 
@@ -309,7 +339,7 @@
             "title": "Map Credit",
             "aliases": "",
             "type": "Unrelated",
-            "description": "This map is being edited by Onni. Uses Leaflet for displaying the map, which is an SVG file. For project authors see below. Map uses \"No Man's Sky Universal Font\" published under SIL Open Font License 1.1.",
+            "description": "This map is being edited by Onni. Uses Leaflet for displaying the map, which is an SVG file. For project authors see below. Map uses \"No Man's Sky Universal Font\" published under SIL Open Font License 1.1. And in case you're wondering, galaxy maps like these are wildly inaccurate. They're easy to make tho.",
             "entryPath": "worldbuilding/wiki/unrelated/authors.md"
         }
     }

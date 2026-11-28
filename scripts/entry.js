@@ -3,7 +3,14 @@
 // ======================
 
 // Register marked-alert once at startup
-marked.use(markedAlert());
+marked.use(
+    markedAlert(),
+    markedFootnote({
+        footnoteDivider: true,
+        refMarkers: true
+    }),
+    markedKatex()
+);
 
 // Data header & Entry rendering
 // -----------------------------
@@ -329,16 +336,21 @@ function parseMarkdown(markdownText, filePath) {
         const href = link.getAttribute('href');
         if (!href) return;
 
+        const mdMatch = href.match(/^(.*?\.md)([?#].*)?$/)
         // Internal md links
-        if (href.endsWith('.md') && !href.startsWith('http') && !href.startsWith('/')) {
+        if (mdMatch && !href.startsWith('http') && !href.startsWith('/')) {
             const dummyBase = 'https://wiki.local/';
-            
+
             // Resolve path relative to current markdown file
             const resolvedUrl = new URL(href, dummyBase + filePath);
             const targetPath = resolvedUrl.pathname.substring(1); // Strip leading slash
 
-            // Route through universal reader
-            link.href = `entry.html?file=${encodeURIComponent(targetPath)}`;
+            // Strip the dummy base prefix if filePath was absolute
+            if (targetPath.startsWith('wiki.local/')) targetPath = targetPath.slice('wiki.local/'.length);
+
+            // Route through universal reader keeping the query
+            const query = mdMatch[2] ?? '';
+            link.href = `entry.html?file=${encodeURIComponent(targetPath)}${query}`;
         }
         else if (href.startsWith('#')) {
             link.href = href;
