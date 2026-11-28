@@ -158,8 +158,18 @@ document.addEventListener('DOMContentLoaded', () => {
 function toggleEntryHeader() {
     const header = document.getElementById('entryHeader');
     if (!header) return; // Prevents the null error if the element isn't rendered yet
-    
+
     header.classList.toggle('headerHidden');
+}
+
+function toggleEntryImages() {
+    const entryBody = document.getElementById('entryBody');
+    entryBody.querySelectorAll('img').forEach(img => {
+        if (img.style.display === 'none') {
+            img.style.display = '';
+        } else img.style.display = 'none'
+    })
+
 }
 
 // Render DOCS metadata header
@@ -334,6 +344,7 @@ function parseMarkdown(markdownText, filePath) {
     // load new HTML string into DOM parser
     const parser = new DOMParser();
     const doc = parser.parseFromString(htmlContent, 'text/html');
+    const baseDir = filePath.slice(0, filePath.lastIndexOf('/') + 1)
 
     // re-route md links
     doc.querySelectorAll('a').forEach(link => {
@@ -370,6 +381,12 @@ function parseMarkdown(markdownText, filePath) {
         }
     });
 
+    // resolve relative img paths
+    doc.querySelectorAll('img[src]').forEach(img => {
+        const src = img.getAttribute('src');
+        if (!src || src.startsWith('/') || src.startsWith('http')) return;
+        img.setAttribute('src', resolveRelativePath(baseDir, src));
+    })
 
     // IMPORTANT return processed string 
     return doc.body.innerHTML;
