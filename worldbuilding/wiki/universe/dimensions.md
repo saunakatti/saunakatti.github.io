@@ -5,7 +5,7 @@ You might be familiar with
 There's 1D, 2D, 3D and sometimes 0D and 4D. The fourth dimension is considered to
 be a dimension of time, although it's not a spatial dimension.
 Since time seems to be a lie, the 4th dimension doesn't exist
-in this projects universe. At least not in the same way.
+in this project's universe. At least not in the same way.
 
 ## The Basis
 
@@ -25,7 +25,17 @@ most common way of achieving this change is to gain momentum. And a lot of
 it. Falling from the [3rd dimension](<#dimension-3>) to the [4th one](#dimension-4) begins when
 the object reaches the speed of light.
 
-## List of Dimensions
+__Dimensional Properties__ refer to the way a dimension may behave due to its
+physical formation or external properties like [Äen'e](../universe/aene.md). For
+example, two-dimensional space acts differently to three-dimensional space.
+
+> [!WARNING]
+> It's important to note that while I've named the dimensions in numerical order
+> comparable of real-life theories, there's basically an infinite amount of dimensions
+> between all of these (there's no in-between). &rarr; All of their dimensional
+> properties are random and have nothing to do with the number.
+
+## List of Major Dimensions
 
 ### Dimension 3
 
@@ -68,20 +78,53 @@ The Deformer does exactly what its name suggests. It forms an impenetrable wall 
 the 3rd and 5th dimensions. This makes entering the 5th dimension by gaining momentum
 impossible.
 
+The Deformers ability to deform matter is based on it's dimensional properties.
+
 ### Dimension 5
 
 _The Äen'e Dimension (Level 3)_
 
 The 5th dimension reduces the distance needed to travel from point A to point B
-far shorter than using the edge between dimensions 3 and 4.
+far shorter than using the edge between dimensions 3 and 4. Getting to this dimension
+isn't possible by accumulating _change_, considering that the Deformer stops everything
+heading here. There also seems to be an unknown way the dimension limits it's usage.
+
+The way ancient high-level technology like
+[wormhole machines](../knowledge/space_travel.md#wormhole-machines) and
+[interdimensional gateways](../knowledge/space_travel.md#interdimensional-gateways)
+create an artificial [dimensional anomaly](../universe/dimensional_amomaly.md) to
+enable travel through this dimension. They essentially open a fracture between the
+dimensions. Best way to describe it is _"poking a hole from point A to B through the
+dimension"_. This way of travel doesn't allow stopping. As soon as you finish
+your journey, your're thrown out. This is explained by the dimension's dimensional
+properties and the unpredictable effects of extreme levels of [Äen'e](../universe/aene.md).
+
+One exception to this rule are [dimensional wells](../things/dimensional_well.md),
+considered to be the most advanced technological marvels ever constructed. And can't
+forget about Äen'e. The most proficient users may be able to conduct short-distance
+[uloevael](../knowledge/space_travel.md#uloevael) through the dimension.
 
 ### Dimension 6
 
 _The Reflector (Level 4)_
 
+Now we start getting into the more bizarre dimensions. Existence of The Reflector
+is one of the wildest theories proposed by the top scientists of
+[The Great Union](../factions/capricorns_great_union.md). The Reflector
+seeks to explain the behaviour of Äen'e and its connection to everything
+in [Ääri](../universe/aari.md), or the whole Universe. No being can
+enter this level, apart of ones consisting of pure Äen'e,
+like [Ääries](../beings/aaries.md) and [Wanderers](../beings/wanderers.md).
+Travel through this dimension is almost instantaneous.
+
+The Reflector is split into two sub-levels 6¹ and 6². The two levels are deeply
+intertwined with one another.
+
 #### Dimension 6¹
 
-_Äene Particles_
+_Äen'e Particles_
+
+
 
 #### Dimension 6²
 

@@ -280,7 +280,12 @@ function fetchWikiMeta(filePath, container) {
                         ? entry.aliases.join(', ')
                         : entry.aliases;
                 }
-        
+
+            let entryDesc = '';
+                if (entry.description) {
+                    entryDesc = entry.description.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2");
+                }
+
             // render header
             container.innerHTML = `
                 <div class="wikiMetaHeader">
@@ -293,6 +298,8 @@ function fetchWikiMeta(filePath, container) {
                         <span class="metaValue">${formattedAliases}</span>
                     </div>
                     ${attributesHtml}
+                    <hr>
+                    ${entryDesc}
                 </div>
             `;
         })
@@ -332,7 +339,20 @@ async function fetchMarkdownContent(filePath) {
 
     } catch (err) {
         console.error('Error loading entry content:', err);
-        entryBody.innerHTML = '<p>Error loading entry content. The entry might be work in progress.</p>';
+        entryBody.innerHTML = `
+        <div style="max-width:min(60em, 100%);">
+            <h1 style="margin-bottom: 0.5em;">Oops, no markdown entry found.</h1>
+            <p>
+                If you clicked on a blue link, the entry probably has metadata in "Tags" section.
+                You can read information there while the entry is a work in progress.
+            <p>
+            <p>
+                You might want to check if the address's "filepath" seems correct.
+                If you came through an incorrectly written link on this site you can report is as a bug.
+            </p>
+        </div>
+        `
+        // <img alt="Spinning Tux penguin." src="assets/images/spinning-tux-lowquality.gif" style="border: none;"></img>
     }
 }
 
