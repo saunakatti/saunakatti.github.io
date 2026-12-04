@@ -9,7 +9,7 @@ in this project's universe. At least not in the same way.
 
 ## The Basis
 
-There are no clear borders between dimensions and dimensions are probably
+There are no clear borders between dimensions and they are probably
 an infinite continuum. So technically there is just one _dimension_,
 [Ääri](../universe/aari.md), and all of the dimensions are just levels of
 Ääri.
@@ -31,7 +31,7 @@ example, two-dimensional space acts differently to three-dimensional space.
 
 > [!WARNING]
 > It's important to note that while I've named the dimensions in numerical order
-> comparable of real-life theories, there's basically an infinite amount of dimensions
+> comparable to real-life theories, there's basically an infinite amount of dimensions
 > between all of these (there's no in-between). &rarr; All of their dimensional
 > properties are random and have nothing to do with the number.
 
@@ -89,7 +89,7 @@ far shorter than using the edge between dimensions 3 and 4. Getting to this dime
 isn't possible by accumulating _change_, considering that the Deformer stops everything
 heading here. There also seems to be an unknown way the dimension limits it's usage.
 
-The way ancient high-level technology like
+Ancient high-level technology like
 [wormhole machines](../knowledge/space_travel.md#wormhole-machines) and
 [interdimensional gateways](../knowledge/space_travel.md#interdimensional-gateways)
 create an artificial [dimensional anomaly](../universe/dimensional_amomaly.md) to
@@ -124,14 +124,27 @@ intertwined with one another.
 
 _Äen'e Particles_
 
-
+Äen'e particles, which are said to link [Äen'e](../universe/aene.md) to the other
+dimensions in different ways. In some dimensions like [The Äen'e Dimension](#dimension-5),
+the effects are extreme, while in others like [the visible dimension](#dimension-3),
+the visible effects are not that major. The manipulation of Äen'e particles
+is possible to some extent.
 
 #### Dimension 6²
 
 _Ääri Particles_
 
+Ääri particles are considered to be the holders of the highest level of authority in
+the Universe. They link everything in the Universe together and to
+[Ääri](../universe/aari.md). They cannot be manipulated
+in any way. They introduce limits to the way Äen'e Particles can be manipulated. 
+
 ### Dimension 7
 
 _The Reiterator (Level 5)_
+
+A theoretical dimension to explain the possibility of multiple universes under one
+[Ääri](../universe/aari.md). This theory also links deeply to the idea of
+[Äärvael](../universe/aarvael.md). After this, there'd only be [Ääri](../universe/aari.md).
 
 

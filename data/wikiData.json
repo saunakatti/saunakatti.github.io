@@ -82,6 +82,7 @@
                 "Capital": "TD-00 (TD-Group)"
             },
             "description": "A large, inhabited region of space in Galactic Region 9, mostly controlled by [[td-group|TD-Group]]. Parts of the region fall under control of [[noian_freedom_union|Noian Freedom Union]]. Connected to [[olias_union|Olia's Union]] via [[olia-noian_route|a major warp route]].",
+            "entryPath": "worldbuilding/wiki/regions/noian.md",
             "onMap": true
         },
         "otar_nebula": {
@@ -93,6 +94,7 @@
                 "Danger Level": "High"
             },
             "description": "A large inner nebula found in [[great_nebula|The Great Nebula]]. Best known for the great [[toopas|Toopa]] realm of [[tor_otar|Tor Otar]] and its surrounding regions.",
+            "entryPath": "worldbuilding/wiki/regions/otar_nebula.md",
             "onMap": true
         },
         "atalval": {
@@ -105,7 +107,8 @@
                 "Capital": "Tophu"
             },
             "description": "An ancient [[toopa|Toopa]] realm. The most collective region found in the galaxy with great inner travel routes and bustling inner regions. The realm's capital is [[tophu|Tophu]] and it's found in [[val_conjunct|The Val Conjunct]].",
-            "entryPath": "worldbuilding/wiki/regions/atalval.md"
+            "entryPath": "worldbuilding/wiki/regions/atalval.md",
+            "onMap": true
         }
 
     },

@@ -1095,10 +1095,10 @@ Md entry rendering page
    /* border: solid 2px var(--color-surface0); */
 }
 
-#entryBody h1 {font-size: 2.3rem; margin-bottom: 0.6em;}
-#entryBody h2 {font-size: 1.9rem; margin-bottom: 0.4em; margin-top: 1.2em;}
-#entryBody h3 {font-size: 1.5rem; margin-bottom: 0.4em; margin-top: 1.2em;}
-#entryBody h4 {font-size: 1.1rem; margin-bottom: 0.3em;}
+#entryBody h1 {font-size: 2.4rem; margin-bottom: 0.6em;}
+#entryBody h2 {font-size: 2rem; margin-bottom: 0.4em; margin-top: 1.2em;}
+#entryBody h3 {font-size: 1.6rem; margin-bottom: 0.4em; margin-top: 1.2em;}
+#entryBody h4 {font-size: 1.2rem; margin-bottom: 0.4em; margin-top: 1.2em;}
 
 
 #entryBody p {
