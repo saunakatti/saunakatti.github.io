@@ -96,7 +96,7 @@ create an artificial [dimensional anomaly](../universe/dimensional_amomaly.md) t
 enable travel through this dimension. They essentially open a fracture between the
 dimensions. Best way to describe it is _"poking a hole from point A to B through the
 dimension"_. This way of travel doesn't allow stopping. As soon as you finish
-your journey, your're thrown out. This is explained by the dimension's dimensional
+your journey, you're thrown out. This is explained by the dimension's dimensional
 properties and the unpredictable effects of extreme levels of [Äen'e](../universe/aene.md).
 
 One exception to this rule are [dimensional wells](../things/dimensional_well.md),
