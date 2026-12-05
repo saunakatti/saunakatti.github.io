@@ -165,7 +165,7 @@
         }
     },
 
-    "factions": {
+    "organizations": {
         "capricorns_great_union": {
             "title": "Capricorn's Great Union",
             "aliases": ["The Great Union", "Capricorn's Union"],
@@ -175,8 +175,8 @@
                 "Location": "Multiple Locations",
                 "Capital": "Tophu"
             },
-            "description": "The most powerful union in the galaxy. The union is made up of lots of smaller independent factions. [[tophu|Tophu]] acts as the union's administrative capital system.",
-            "entryPath": "worldbuilding/wiki/factions/capricorns_great_union.md"
+            "description": "The most powerful union in the galaxy. The union is made up of lots of smaller independent organizations. [[tophu|Tophu]] acts as the union's administrative capital system.",
+            "entryPath": "worldbuilding/wiki/organizations/capricorns_great_union.md"
         },
         "olias_union": {
             "title": "Olia's Union",
@@ -188,7 +188,7 @@
                 "Capital": "Oliarion"
             },
             "description": "Olia's Union is a large union in Galactic Region 8. Composed of smaller independent unions and peoples. [[oliarion|Oliarion]] is the Union's Capital and houses its senate. The Union's systems are guarded by [[olias_security_corporations|The OSC]].",
-            "entryPath": "worldbuilding/wiki/factions/olias_union.md",
+            "entryPath": "worldbuilding/wiki/organizations/olias_union.md",
             "onMap": true
         },
         "arvens_realm": {
@@ -201,7 +201,7 @@
                 "Capital": "Arven"
             },
             "description": "A powerful and large union found close to [[half_dead_void|The Half Dead Void]]. Arven's Realm is split into five sectors with their own capitals. The union's capital is [[arven|Arven]].",
-            "entryPath": "worldbuilding/wiki/factions/arvens_realm.md",
+            "entryPath": "worldbuilding/wiki/organizations/arvens_realm.md",
             "onMap": true
         }
     },

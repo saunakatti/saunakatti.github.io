@@ -9,14 +9,14 @@ it doesn't matter because nothing depends on the tool itself.
 I'm also moving away from [Obsidian](#)
 in favour of simpler tools.
 
-### Line Lenght
+### Line Length
 
 All tools don't have an automatic line wrapper so
 I've decided to to keep line length at around 80, which is a common
-recommendation for readibility.
+recommendation for readability.
 
 The website does not care about normal line breaks since markdown
-actually ingnores those on default when rendered. If you want a line break to display
+actually ignores those on default when rendered. If you want a line break to display
 on something like the website, leave two empty spaces after a line.
 
 ### Links
@@ -31,7 +31,66 @@ relative links.
 
 ### Math and other misc
 
-Code should now work. Math not at the moment.
+Inline code and codeblocks are native md features although the website has
+some extra functions. Math isn't but is really common in markdown software.
+Math on site uses LaTeX (or more precisely KaTeX).
+
+#### Inline Code
+
+```md
+You can echo "Hello World!" with `echo 'Hello World!'`
+```
+__Output:__    
+You can echo "Hello World!" with `echo 'Hello World!'`
+
+#### Codeblocks
+
+````md
+Make a codeblock like this:  
+```py
+for i in range(0, 10):
+    print("Hello World!")
+    i += 1
+```
+````
+__Output:__  
+Make a codeblock like this:  
+```py
+for i in range(0, 10):
+    print("Hello World!")
+    i += 1
+```
+
+#### Inline Math
+
+```md
+Did you know that $a^{-n}=\frac{1}{a^n},a\neq0,n\in\mathbb{Z}_+$?
+```
+__Output:__  
+Did you know that $a^{-n}=\frac{1}{a^n}, a\neq0, n\in\mathbb{Z}_+$?
+
+#### Block Equations
+
+```md
+This is an equation:  
+$$
+\begin{align}
+2x^2+4x-1 &= 0 \\
+x &= \dfrac{-5\pm\sqrt{4^2-4\cdot4\cdot1}}{2\cdot2} \\
+x &= -\dfrac{5}{4}
+\end{align}
+$$
+```
+__Output:__  
+This is an equation:
+
+$$
+\begin{align}
+2x^2+4x-1 &= 0 \\
+x &= \dfrac{-5\pm\sqrt{4^2-4\cdot4\cdot1}}{2\cdot2} \\
+x &= -\dfrac{5}{4}
+\end{align}
+$$
 
 ## File Names
 
@@ -46,7 +105,7 @@ _wikiData.json_ easier.
 ## Images
 
 All images should be compressed and private metadata removed before
-they get uploaded. Non-compressed files are stored locally.
+they get uploaded.
 
 ## Artificial Intelligence
 
@@ -66,7 +125,7 @@ copied to the markdown article.
 
 ## wikiData.json
 
-This is the correct format for entries in wikidata.json (under its respective category):
+This is the correct format for an entry in wikiData.json (under its respective category):
 
 ```json
 // The ID found on the map. If not on the map, use one according to syntax.
@@ -84,7 +143,7 @@ This is the correct format for entries in wikidata.json (under its respective ca
         "Location": "Capricorn's Great Nebula"
     },
     // A short, preferably quite a lot longer than this one, summary of the entry.
-    // JS parses Wiki-style links which use [[id|label]] format. The description must be on one line. (Ask json, not me.)
+    // JS parses Wiki-style links which use [[id|label]] format. The description must be on one line. (Ask json, not me.) This will also be visible in tooltips.
     "description": "An area of extreme cosmic activity in the eye of [[great_nebula|The Great Nebula]]. Traversing here is thought to be impossible. Hides the [[ajankajo|Ajankajo]] System.",
     // The absolute path (without the first "/") to the entries full markdown article. (This is the one that goes to "?entry=...")
     "entryPath": "worldbuilding/wiki/regions/nexus.md",

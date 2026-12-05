@@ -1023,6 +1023,11 @@ Worldbuilding home page
     max-height: 25em;
 }
 
+.wb-home-updates #wikiRssContainer {
+    overflow-y: scroll;
+    max-height: 50em;
+}
+
 /* ====================
 RSS feed stuff
 ==================== */
@@ -1186,6 +1191,36 @@ Md entry rendering page
     margin-bottom: 0;
     pointer-events: none; /* Prevents interaction while hidden */
 }
+
+/* Entrybody Tooltips */
+
+#tooltipContainer {
+  max-width: 320px;
+  padding: 8px 12px;
+  background: var(--color-mantle);
+  color: var(--color-text);
+  box-shadow: 0 2px 8px #0004;
+  border: 2px solid var(--color-surface0);
+}
+
+#tooltipContainer[hidden] {
+  display: none !important;
+}
+
+#tooltipContainer .tooltip-heading {
+    font-size: 1.1rem;
+}
+
+#tooltipContainer .tooltip-type {
+    font-size: 1rem;
+    color: var(--color-subtext0);
+}
+
+#tooltipContainer .tooltip-desc {
+    font-size: 0.90rem;
+    margin-top: 0.2em;
+}
+
 /* || Md callouts */
 
 /* Base Callout Container */
@@ -1786,6 +1821,10 @@ Accessibility
         margin-bottom: 1em;
         font-size: 0.95rem;
         margin-left: 1em;
+    }
+
+    #entryBody tr {
+        font-size: 0.9rem;
     }
 
 }
