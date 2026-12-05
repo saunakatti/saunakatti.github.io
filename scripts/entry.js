@@ -58,7 +58,7 @@ function resolveRelativePath(currentPath, relativePath) {
 }
 
 // Add the class wiki-missing to links with no entry in datafile of currently active group (blog, wb, docs)
-async function markMissingMdLinks(html, currentFilePath) {
+async function markMdLinks(html, currentFilePath) {
     const dataFile = getDataFileForPath(currentFilePath);
     const data = await getData(dataFile);
 
@@ -91,11 +91,24 @@ async function markMissingMdLinks(html, currentFilePath) {
 
         targetPath = targetPath.split(/[?#]/)[0];
 
+        if (!href.startsWith('http') && !href.startsWith('#') && !href.endsWith('.html')) {
+            a.classList.add('wiki-local')
+            
+            for (const [categoryId, category] of Object.entries(data)) {
+                for (const [entryId, entry] of Object.entries(category || {})) {
+                    if (entry?.entryPath === targetPath) {
+                    a.dataset.entryCategory = categoryId;
+                    a.dataset.entryId = entryId;
+                    break;
+                    }
+                }
+            }
+        }
+
         // If it's an internal entry link and not found in the valid paths, add your red CSS class
         if (!href.startsWith('http') && !href.startsWith('#') && !href.endsWith('.html') && !validPaths.has(targetPath)) {
             a.classList.add('wiki-missing');
         }
-
     });
 
     return doc.body.innerHTML;
@@ -133,6 +146,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // Render MD as HTML in page's #entryBody (see the function)
+    if (filePath) {
+        fetchMarkdownContent(filePath)
+    } 
+
     // Populate directory sidebar and meta header based on group
     if (isBlog) {
         populateSidebarDirectory('blog');
@@ -146,11 +164,6 @@ document.addEventListener('DOMContentLoaded', () => {
         populateSidebarDirectory('worldbuilding');
         fetchWikiMeta(filePath, headerContainer);
     }
-
-    // Render MD as HTML in page's #entryBody (see the function)
-    if (filePath) {
-        fetchMarkdownContent(filePath)
-    } 
 
 });
 
@@ -319,7 +332,7 @@ async function fetchMarkdownContent(filePath) {
         // Convert Markdown to HTML (using own parser function with marked and some link handling)
         let renderedHtml = (parseMarkdown(markdownText, filePath));
         // Add class wiki-missing to links in question
-        renderedHtml = await markMissingMdLinks(renderedHtml, filePath);
+        renderedHtml = await markMdLinks(renderedHtml, filePath);
         // Render the html in #entryBody
         entryBody.innerHTML = renderedHtml
 
@@ -328,6 +341,7 @@ async function fetchMarkdownContent(filePath) {
             Prism.highlightAllUnder(entryBody);
         }
 
+        setupWikiTooltips(filePath)
         addHeadingIds();
         generateToc();
 
@@ -411,6 +425,61 @@ function parseMarkdown(markdownText, filePath) {
     // IMPORTANT return processed string 
     return doc.body.innerHTML;
 }
+
+// -----------------------------------
+// TOOLTIP SETUP run by fetchMdContent
+//-------------------------------------
+async function setupWikiTooltips(filePath) {
+    const content = document.querySelector("#entryBody");
+    const tooltip = document.querySelector("#tooltipContainer");
+    const dataFile = getDataFileForPath(filePath);
+    const response = await fetch(dataFile);
+    const metadata = await response.json();
+
+    if (!content || !tooltip) return;
+
+        function showFor(link) {
+        const entry = metadata[link.dataset.entryCategory]?.[link.dataset.entryId];
+        if (!entry) return;
+
+        let entryDesc = '';
+        if (entry.description) {
+            entryDesc = entry.description.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2");
+        }
+
+        tooltip.innerHTML = `
+        <strong class="tooltip-heading">${entry.title}</strong>&nbsp; <span class="tooltip-type">(${entry.type})</span>
+        <br> <p class="tooltip-desc">${entryDesc}</p>`;
+        tooltip.hidden = false;
+
+        const rect = link.getBoundingClientRect();
+        tooltip.style.position = "fixed";
+        tooltip.style.left = `${rect.left}px`;
+        tooltip.style.top = `${rect.bottom + 6}px`;
+        tooltip.style.zIndex = "1000";
+    }
+
+  content.addEventListener("mouseover", event => {
+    const link = event.target.closest?.("a[data-entry-id]");
+    if (link && content.contains(link)) showFor(link);
+  });
+
+  content.addEventListener("mouseout", event => {
+    const link = event.target.closest?.("a[data-entry-id]");
+    if (!link || link.contains(event.relatedTarget)) return;
+    tooltip.hidden = true;
+  });
+
+  content.addEventListener("focusin", event => {
+    const link = event.target.closest?.("a[data-entry-id]");
+    if (link) showFor(link);
+  });
+
+  content.addEventListener("focusout", () => {
+    tooltip.hidden = true;
+  });
+}
+
 
 // Heading Handling
 // --------------------

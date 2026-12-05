@@ -7,6 +7,18 @@
         <language>en-us</language>
 
         <item>
+            <title>Feature: Tooltip Previews</title>
+            <link>https://saunakatti.github.io/worldbuilding.html</link>
+            <description>
+                When reading an entry on the entry page, hovering over a
+                link shows a tooltip with a summary of the entry. Functionality
+                on mobile hasn't been tested.
+            </description>
+            <pubDate>Sat, 5 Dec 2026 14:39:00 +0200</pubDate>
+            <guid>tag:saunakatti.github.io,2026:wikiupdates.5</guid>
+        </item>
+
+        <item>
             <title>Feature: New Worldbuilding Homepage</title>
             <link>https://saunakatti.github.io/worldbuilding.html</link>
             <description>

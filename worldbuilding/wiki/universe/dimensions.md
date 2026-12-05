@@ -110,7 +110,7 @@ _The Reflector (Level 4)_
 
 Now we start getting into the more bizarre dimensions. Existence of The Reflector
 is one of the wildest theories proposed by the top scientists of
-[The Great Union](../factions/capricorns_great_union.md). The Reflector
+[The Great Union](../organizations/capricorns_great_union.md). The Reflector
 seeks to explain the behaviour of Äen'e and its connection to everything
 in [Ääri](../universe/aari.md), or the whole Universe. No being can
 enter this level, apart of ones consisting of pure Äen'e,
