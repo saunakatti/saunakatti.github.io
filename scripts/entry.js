@@ -90,6 +90,7 @@ async function markMdLinks(html, currentFilePath) {
         }
 
         targetPath = targetPath.split(/[?#]/)[0];
+        currentTopLevel = currentFilePath.split((/^([^/]+).*/))[1]
 
         if (!href.startsWith('http') && !href.startsWith('#') && !href.endsWith('.html')) {
             a.classList.add('wiki-local')
@@ -106,7 +107,7 @@ async function markMdLinks(html, currentFilePath) {
         }
 
         // If it's an internal entry link and not found in the valid paths, add your red CSS class
-        if (!href.startsWith('http') && !href.startsWith('#') && !href.endsWith('.html') && !validPaths.has(targetPath)) {
+        if (!href.startsWith('http') && !href.startsWith('#') && !href.endsWith('.html') && !validPaths.has(targetPath) && targetPath.startsWith(currentTopLevel)) {
             a.classList.add('wiki-missing');
         }
     });
