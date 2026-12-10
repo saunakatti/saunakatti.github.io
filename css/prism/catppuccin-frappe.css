@@ -145,7 +145,7 @@ div.code-toolbar > .toolbar {
   top: 0.3em;
   right: 0.2em;
   transition: opacity 0.3s ease-in-out;
-  opacity: 1;
+  opacity: 0;
 }
 
 div.code-toolbar:hover > .toolbar {
