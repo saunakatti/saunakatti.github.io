@@ -17,4 +17,4 @@ The Ääri can also be pretty much just seen as the Universe.
 greater knowledge on Ääri are mainly unknown and prefer to stay hidden or silent. A good
 example of this would be the [Tellusians](../beings/tellusians.md) or beings found near
 the [Foundries](./foundries.md). Smaller civilications are usually found in hidden regions
-near [Emitters]().
+near [Emitters](../universe/emitters.md).
