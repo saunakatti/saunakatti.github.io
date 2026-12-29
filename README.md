@@ -1,6 +1,6 @@
 # New and simple site
 
-# Temporary links
+## Temporary links
 
 Worldbuilding  
 <https://saunakatti.github.io/worldbuilding>
