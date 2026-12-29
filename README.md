@@ -1,5 +1,17 @@
 # New and simple site
 
+# Temporary links
+
+Worldbuilding  
+<https://saunakatti.github.io/worldbuilding>
+
+FriendlySMP Archive  
+<https://saunakatti.github.io/fsmp>
+
+Minecraft larp site  
+<https://saunakatti.github.io/minecraft>
+
+
 ## TODO
 
 - Chattable chat
