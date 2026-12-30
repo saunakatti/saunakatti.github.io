@@ -18,3 +18,7 @@ Minecraft larp site
 - rss feed + display
 - status cafe???
 - links to Quartz folders
+
+- idea?
+  - full page pic with clickable images
+  - how on mobile?
