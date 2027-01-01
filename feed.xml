@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+        <title>Saunakatti's Cozy Corner</title>
+        <link>https://saunakatti.github.io/</link>
+        <description>All kinds of stuff.</description>
+        <language>en-us</language>
+        <image>
+            <url>https://saunakatti.github.io/assets/saunakatti.jpg</url>
+            <title>Saunakatti's Website Updates</title>
+            <link>https://saunakatti.github.io/</link>
+        </image>
+
+        <item>
+            <title>New site I guess</title>
+            <link>https://saunakatti.github.io/2027/01/01</link>
+            <description>
+                Now the site's starting to look a bit more like I imagined.
+            </description>
+            <pubDate>Fri, 1 Jan 2027 23:50:00 +0200</pubDate>
+            <guid>tag:saunakatti.github.io,2027:blogs.1</guid>
+        </item>
+
+    </channel>
+</rss>
